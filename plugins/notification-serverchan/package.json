@@ -1,0 +1,52 @@
+{
+  "name": "@auto-mas/auto-mas-plugin-notification-serverchan",
+  "version": "0.1.3",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": {
+      "mas-development": "./src/index.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "keywords": [
+    "auto-mas-plugin"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "AUTO-MAS notification-serverchan Cordis component",
+  "mas": {
+    "hidden": false,
+    "category": "notification",
+    "description": {
+      "zh": "通过 Server 酱 Turbo 或 Server 酱³ 推送通知",
+      "en": "Push notifications through ServerChan Turbo or ServerChan³"
+    }
+  },
+  "autoMas": {
+    "id": "notification-serverchan",
+    "abi": 1,
+    "hostDependencies": {
+      "cordis": "4.0.0-rc.13",
+      "jsonc-parser": "3.3.1",
+      "schemastery": "3.18.0",
+      "@auto-mas/plugin-sdk": "0.1.0"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AUTO-MAS-Project/AUTO-MAS-Cordis-Notifications.git",
+    "directory": "plugins/notification-serverchan"
+  },
+  "peerDependencies": {
+    "@auto-mas/plugin-sdk": "0.1.0"
+  }
+}
